@@ -1,0 +1,6 @@
+Kinetic coefficient >= 1.892 and indirect coefficient <= 1.68.
+Conditional Green discount exceeds its target by at least 0.019.
+interior, screening, exterior, gain (per spin)
+0.136325 0.007776 0.037202 0.184849
+Certified margin per spin > 0.003.
+PASS at alpha = 2/15.
